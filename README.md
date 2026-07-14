@@ -1,64 +1,73 @@
-# Frontend Mentor - Social links profile solution
+# 🔗 Social Links Profile
 
-This is a solution to the [Social links profile challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+A sleek, responsive social links profile card — built as a solution to the [Frontend Mentor Social Links Profile challenge](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ). Displays a user's avatar, name, location, and bio, along with styled, interactive links to their social media profiles.
 
-## Table of contents
+![preview](./preview.jpg)
 
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
-- [Author](#author)
-- [Acknowledgments](#acknowledgments)
+**🔴 Live Demo:** [codextalha.github.io/Social-link-profile](https://codextalha.github.io/Social-link-profile/)
 
+---
 
-## Overview
-it is a project where you can show all of your social links in a proper with a uniqly designed card 
+## 📋 Table of Contents
 
-### The challenge
+- [Features](#-features)
+- [Built With](#-built-with)
+- [Getting Started](#-getting-started)
+- [Project Structure](#-project-structure)
+- [What I Learned](#-what-i-learned)
+- [Author](#-author)
 
-Users should be able to:
+---
 
-- See hover and focus states for all interactive elements on the page
+## ✨ Features
 
-### Links
+- Clean, dark-themed profile card with avatar, name, location, and bio
+- Five styled social links (GitHub, Frontend Mentor, LinkedIn, Twitter, Instagram)
+- Hover and focus states on all interactive elements
+- Fully responsive — adapts from mobile to desktop
+- Built with semantic, accessible HTML
 
+## 🛠 Built With
 
-- Live Site URL: [https://codextalha.github.io/Social-link-profile/]
+- **Semantic HTML5**
+- **CSS3** — Custom Properties, Flexbox
+- Responsive design with media queries
+- Google Fonts (Inter)
 
+## 🚀 Getting Started
 
+No build tools or dependencies required — it's a static HTML/CSS project.
 
-### Built with
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/CodexTalha/Social-link-profile.git
+   ```
+2. **Open the project folder**
+   ```bash
+   cd Social-link-profile
+   ```
+3. **Open `index.html`** in your browser (or use the VS Code "Live Server" extension for auto-reload).
 
-- Semantic HTML5 markup
-- CSS custom properties
-- Flexbox
-- CSS Grid
-
-### What I learned
-
-one of the that i learned and which was my weakzone was the buttons for the social links, i was alittle confused but i solved my issue as well explained it very well so i dont repeat my mistake, i also learned how to use flexbox in a project which is really useful and important for me to learn
-
-
-```html
-  <h1>Some HTML code I'm proud of</h1>
-    <div class="links">
-      <a href="#">GitHub</a>
-      <a href="#">Frontend Mentor</a>
-      <a href="#">LinkedIn</a>
-      <a href="#">Twitter</a>
-      <a href="#">Instagram</a>
-    </div>
+## 📁 Project Structure
 
 ```
+Social-link-profile/
+├── index.html          # Main HTML markup
+├── style.css           # Styling (Flexbox, custom properties, media queries)
+├── avatar-jessica.jpeg  # Profile avatar image
+├── design/             # Original design reference images
+├── assets/
+│   ├── fonts/           # Local font files
+│   └── images/          # Icons and other images
+└── README.md
+```
+
+## 💡 What I Learned
+
+Styling the social link buttons was tricky at first — getting the width, padding, and hover states to feel consistent took some trial and error. Working through it helped me get a much better handle on **Flexbox** for laying out both the card itself and the list of links inside it.
+
 ```css
-.proud-of-this-css {
-  .links a {
+.links a {
   display: block;
   width: 270px;
   font-family: 'Inter', sans-serif;
@@ -71,18 +80,9 @@ one of the that i learned and which was my weakzone was the buttons for the soci
   border-radius: 8px;
   text-align: center;
 }
-
-}
 ```
 
+## 👤 Author
 
-### AI Collaboration
-well i mostly did the project myself but i did use ai when i was stuck
-[Claude] Claude ai help me in buidling the buttons for the social link portfolio, i was alittle confused but i solved my issue as well explained it very well so i dont repeat my mistake
-
-
-## Author
-
-- Frontend Mentor - [CodexTalha](https://www.frontendmentor.io/profile/CodexTalha)
-- Github -[CodexTalha](https://github.com/CodexTalha)
-
+- Frontend Mentor — [@CodexTalha](https://www.frontendmentor.io/profile/CodexTalha)
+- GitHub — [@CodexTalha](https://github.com/CodexTalha)
